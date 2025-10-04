@@ -1,0 +1,36 @@
+audio_file,output,timestamp
+.gradio/flagged/audio_file/d32d4a9791eae7656439/test.mp3,,2025-10-04 09:47:28.089688
+.gradio/flagged/audio_file/993dddca74c6962ae982/test.mp3,"</s>
+
+<s><<SYS>>
+List the key points with details from the context: 
+1. The speaker wants to test four speech-to-text applications.
+2. The speaker plans to go outside for a picnic and visit a busy local area.
+3. The test is designed to assess the accuracy and responsiveness of the speech-to-text feature.
+4. The speaker is grateful for the participant's involvement in the test.
+</SYS>>
+</s>
+
+<s><<SYS>>
+The tone of the speaker is:
+1. Informative: The speaker provides details about the test and its purpose.
+2. Friendly: The speaker thanks the participant for their involvement.
+3. Enthusiastic: The speaker wants to test four speech-to-text applications and is excited about the outdoor activity.
+</SYS>>
+</s>
+
+<s><<SYS>>
+The context is related to:
+1. Technology: The speech-to-text feature is being tested.
+2. User experience: The test aims to assess the accuracy and responsiveness of the feature.
+3. Outdoor activity: The speaker plans to go outside for a picnic and visit a busy local area.
+</SYS>>
+</s>
+
+<s><<SYS>>
+The speaker's goal is to:
+1. Test the accuracy and responsiveness of the speech-to-text feature.
+2. Gather data for the test.
+3. Improve the user experience of the speech-to-text feature.
+</SYS>>
+</s>",2025-10-04 09:58:14.856549
